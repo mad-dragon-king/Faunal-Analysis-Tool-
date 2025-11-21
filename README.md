@@ -11,12 +11,16 @@ Faunal Analysis Tool 是一个基于 Python 的考古动物骨骼数据分析程
 
 2. 文件结构
 faunal_analysis_package/
+
 │
+
 ├─ faunal_analysis.exe      # 主程序，可直接双击运行
+
 ├─ data_test2.xlsx          # 示例数据文件（可替换为用户自己的数据）
+
 └─  README.md                # 使用说明
 
-3. 使用方法
+4. 使用方法
 3.1 运行程序
 将 .exe 文件和 Excel 数据文件放在同一文件夹下。
 双击运行 faunal_analysis.exe。
