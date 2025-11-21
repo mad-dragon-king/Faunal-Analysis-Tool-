@@ -1,15 +1,21 @@
 # Faunal-Analysis-Tool-
+
 Perform basic cleaning and organization of animal bone data excavated from the site, and calculate NISP, MNI, and MNE.
+
 1. 程序简介
 
 Faunal Analysis Tool 是一个基于 Python 的考古动物骨骼数据分析程序，支持：
 
 自动清洗骨骼数据表格
+
 生成粗略的 NISP / MNI/MNE统计 ； 生成 NISP / MNI 环形饼图（支持中文标签）；检查不规范数据进行二次核查；
+
 输出分析结果 Excel 文件
+
 可直接运行，无需安装 Python（通过打包成 .exe）
 
 2. 文件结构
+
 faunal_analysis_package/
 
 │
@@ -20,18 +26,28 @@ faunal_analysis_package/
 
 └─  README.md                # 使用说明
 
-4. 使用方法
+3. 使用方法
+
 3.1 运行程序
+
 将 .exe 文件和 Excel 数据文件放在同一文件夹下。
+
 双击运行 faunal_analysis.exe。
 
 3.2 输入数据文件
+
 程序启动时，会提示输入要处理的 Excel 文件路径：
+
 请输入要处理的 Excel 文件路径（回车使用默认: data_test2.xlsx）：
+
 ***注意：文件路径不要包含引号！会导致路径错误！
+
 回车：使用默认文件 data_test2.xlsx。
+
 自定义路径：输入完整文件路径，例如：
+
 D:/MyData/my_faunal_data.xlsx
+
 ***注意：文件路径不要包含引号！会导致路径错误！
 
 ⚠️ 注意：Windows 下可以使用 / 或 \\ 作为分隔符。
@@ -39,55 +55,82 @@ D:/MyData/my_faunal_data.xlsx
 程序会检查文件是否存在，如果路径错误，会提示重新输入。
 
 4. 数据要求
+
 支持 Excel 文件（.xlsx 或 .xls）
+
 必须包含程序要求的列名（务必一模一样，只能多不能少）：
+
 骨骼编号	
+
 探方	
+
 单位	
+
 层位	
+
 分期	
+
 动物种属	
+
 左/右	
+
 骨骼名称	
+
 骨骼完整程度	
 
 列名首尾不能有多余空格。程序会自动清洗部分数据，但缺少关键列会提示警告。请再次检查自己的数据，第一行是否是列名，不能是合并表格等其他格式
 
 5. 输出结果
+   
 默认输出文件和图片会保存在 程序运行的当前文件夹：
 
 环形饼图：nisp_mni_pies.png
 
 清洗后的数据表将会有6个：
+
 cleaning_trace.xlsx ：清洗阶段变动过的数据，例如含有“？”、“?”、“-”、“不明动物”、“待查动物”、“空格 ”将不会被列入计算
+
 注意：
+
 ①本程序中对于骨骼部位含有问号的数据采取了宽松处理，既去掉问号后仍然参与计算，如果想要严格处理含有问号的骨骼部位，
 请自行修改源码def clean_question_marks(text, keep_uncertain=True) 改为 keep_uncertain=False
+
 ②在“左/右”这一列中，请只使用“左”或“右”进行区分，其余均不进行处理
+
 ③在骨骼完整程度中，请只使用'>3/4', '>1/2', '<1/2'进行区分
 
 result_nisp.xlsx：NISP的结果
+
 result_excluded_nisp.xlsx：不被列入计算NISP的数据（便于核查，多半为数据不规范）
 
 result_mni.xlsx：MNI的结果
+
 result_excluded_mni.xlsx：不被列入计算MNI的数据（便于核查，多半为数据不规范）
 
 result_mne.xlsx：MNE的结果
 
 6. 注意事项
+
 系统兼容性
+
 Windows 系统可直接运行 .exe
+
 暂不考虑LINUX和MAC系统
 
 文件路径
+
 Windows 下使用路径时可用 / 或 \\
+
 **注意：不要有引号
+
 不要在文件名或路径中使用中文特殊字符，以避免异常。
 
 因为涉及到骨骼归类中文处理会比较麻烦，所以在处理骨骼部位这一列时会进行翻译，目前暂时有的对照表如下，如果需要改动请自行在config.py文件里进行删减
 
 7. 联系方式
+
 如在使用过程中遇到问题，请联系程序作者：
+
 邮箱  1966995825@qq.com/ 小红书95224893272
 
 BONE_NAME_MAP = {
@@ -273,14 +316,18 @@ BONE_NAME_MAP = {
 用途限定
 
 本程序仅限 学术研究、教学和个人学习使用。
+
 禁止用于商业盈利或销售行为。
 
 数据与结果责任
 
 程序仅为数据处理和统计工具，结果需结合专业判断解读。
+
 作者对因程序使用导致的任何损失不承担责任。
 
 法律声明
 禁止未经授权的商业使用、剽窃或非法传播。
+
 使用本程序即表示同意以上条款。
-源码将上传至GITHUB
+
+源码已上传至GITHUB
