@@ -1,0 +1,180 @@
+BONE_NAME_MAP = {
+    # 头部骨骼
+    "头骨": "skull",
+    "下颌骨": "mandible",
+    "上颌骨": "maxilla",
+    "额骨": "frontal bone",
+    "颞骨": "temporal bone",
+    "颧骨": "zygomatic",
+    "顶骨": "parietal",
+    "基枕骨": "basioccipital",
+    "腭骨": "palatine",
+    "齿骨": "dentary",
+    "前颌骨": "premaxilla",
+    "颌前骨": "premaxilla",
+    "方骨": "quadrate",
+    "舌骨": "hyoid",
+    "额前骨": "frontoparietal bone",
+    
+    # 牙齿
+    "臼齿": "molar",
+    "切齿": "incisor",
+    "犬齿": "canine",
+    "齿": "tooth",
+    "臼齿残块": "molar fragment",
+    
+    # 脊柱
+    "脊椎": "vertebra",
+    "颈椎": "cervical vertebra",
+    "胸椎": "thoracic vertebra",
+    "腰椎": "lumbar vertebra",
+    "尾椎": "caudal vertebra",
+    "荐骨": "sacrum",
+    "寰椎": "atlas",
+    "枢椎": "axis",
+    "寰锥": "atlantoaxial complex",
+    "第一腰椎": "first lumbar vertebra",
+    "第二腰椎": "second lumbar vertebra",
+    "第六腰椎": "sixth lumbar vertebra",
+    "第六或第七腰椎": "lumbar vertebra VI or VII",
+    "第三颈椎": "third cervical vertebra",
+    "第四颈椎": "fourth cervical vertebra",
+    "第七颈椎": "seventh cervical vertebra",
+    "第6颈椎": "sixth cervical vertebra",
+    
+    # 上肢骨骼
+    "肩胛骨": "scapula",
+    "锁骨": "clavicle",
+    "肱骨": "humerus",
+    "尺骨": "ulna",
+    "桡骨": "radius",
+    "上腕骨": "upper arm bone",
+    
+    # 下肢骨骼
+    "盆骨": "pelvis",
+    "髋骨": "ilium",
+    "股骨": "femur",
+    "髌骨": "patella",
+    "胫骨": "tibia",
+    "腓骨": "fibula",
+    "踝骨": "ankle bone",
+    "楔骨": "cuneiform",
+    
+    # 手足骨骼
+    "腕骨": "carpal",
+    "掌骨": "metacarpal",
+    "指/趾骨": "phalanx",
+    "第一指/趾骨": "first phalanx",
+    "第二指/趾骨": "second phalanx",
+    "第三指/趾骨": "third phalanx",
+    "跗骨": "tarsal",
+    "跖骨": "metatarsal",
+    "跟骨": "calcaneus",
+    "距骨": "talus",
+    "趾骨": "toe phalanx",
+    "指骨": "phalange",
+    "第一趾骨": "first toe phalanx",
+    "第二趾骨": "second toe phalanx",
+    "第二指骨": "second finger phalanx",
+    
+    # 腕部和跗部特定骨骼
+    "桡腕": "radiocarpal",
+    "尺腕": "ulnocarpal",
+    "副腕": "accessory carpal",
+    "副腕骨": "accessory carpal",
+    "中间腕": "intermediate carpal",
+    "第四腕": "carpal IV",
+    "第四腕骨": "carpal IV",
+    "第三跗骨": "tarsal III",
+    "第四跗骨": "tarsal IV",
+    "胫跗骨": "tibiotarsus",
+    "腕掌骨": "carpometacarpus",
+    "跗跖骨": "tarsometatarsus",
+    
+    # 籽骨和软骨
+    "远籽骨": "distal sesamoid",
+    "近籽骨": "proximal sesamoid",
+    "肋软骨": "costal cartilage",
+    
+    # 特殊结构
+    "肋骨": "rib",
+    "角": "horn",
+    "鹿角": "antler",
+    "黄牛角": "cattle horn",
+    "刺": "spine",
+    "壳": "shell",
+    "背甲": "carapace",
+    "腹甲": "plastron",
+    
+    # 鱼类骨骼
+    "鳃盖骨": "opercular bone",
+    "前鳃盖骨": "preopercular",
+    "咽骨": "pharyngeal bone",
+    "鳍棘": "fin spine",
+    "胸鳍棘": "pectoral spine",
+    "背鳍棘": "dorsal fin spine",
+    "主鳃盖骨": "opercular",
+    "角舌骨": "ceratohyal",
+    "舌颌骨": "ceratobranchial",
+    "后匙骨": "epihyal",
+    "上舌骨": "epibranchial",
+    "鳃骨条骨": "branchiostegal ray",
+    "前鳃骨骨": "branchiostegal bone",
+    
+    # 复合结构和部位
+    "尺骨和桡骨": "ulna and radius",
+    "胫骨和腓骨": "tibia and fibula",
+    "上颌骨和颧骨": "maxilla and zygomatic",
+    "额前骨和上颌骨": "frontoparietal + maxilla",
+    "额前骨 上颌骨": "frontoparietal + maxilla",
+    "掌跖骨": "metapodial",
+    "第三/第四掌/跖骨": "metapodial III/IV",
+    "3/4掌跖骨": "metapodial III/IV",
+    "第二或第五掌跖骨": "metapodial II or V",
+    "距骨和中央跗骨": "astragalus + central tarsal",
+    "股骨或胫骨": "femur or tibia",
+    
+    # 具体命名骨骼
+    "中央跗骨": "central tarsal",
+    "中心跗骨": "central tarsal",
+    "第2和第3腕骨": "carpals II and III",
+    "第4腕骨": "carpal IV",
+    "第2和第3跗骨": "tarsals II and III",
+    "第二和第三跗骨": "tarsals II and III",
+    
+    # 解剖部位和特征
+    "关节骨": "articular",
+    "关节面": "articular surface",
+    "与胸鳍相接部分": "pectoral articulation",
+    "长骨骨干": "diaphysis",
+    "近端": "proximal end",
+    "外髁": "lateral condyle",
+    "肋骨体中间段": "midshaft rib",
+    "跗第一指/趾骨": "first tarsal phalanx",
+    "大指近指节骨": "proximal phalanx (hallux)",
+    "大指中指节骨": "middle phalanx (hallux)",
+    
+    # 特殊类型
+    "假棘": "false spine",
+    "棘刺": "spiny process",
+    "胸鳍刺": "pectoral spine",
+    
+    # 一般分类
+    "长骨": "long bone",
+    "碎骨": "fragmented bone",
+    "不明骨": "unidentified",
+    "下颌骨残块": "mandible fragment",
+    
+    # 具体编号骨骼
+    "第一掌骨": "first metacarpal",
+    "第二掌骨": "second metacarpal",
+    "第三掌骨": "third metacarpal",
+    "第四掌骨": "fourth metacarpal",
+    "第五掌骨": "fifth metacarpal",
+    "第一跖骨": "first metatarsal", 
+    "第二跖骨": "second metatarsal",
+    "第三跖骨": "third metatarsal",
+    "第四跖骨": "fourth metatarsal",
+    "第五跖骨": "fifth metatarsal"
+}
+
